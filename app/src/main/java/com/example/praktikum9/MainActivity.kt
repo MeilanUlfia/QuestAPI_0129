@@ -7,10 +7,9 @@ import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
-import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import com.example.praktikum9.ui.theme.Praktikum9Theme
+import com.example.praktikum9.uicontroller.DataSiswaApp
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -19,7 +18,6 @@ class MainActivity : ComponentActivity() {
         setContent {
             Praktikum9Theme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    // DIUBAH: Greeting diganti DataSiswaApp
                     DataSiswaApp(
                         modifier = Modifier.padding(innerPadding)
                     )
@@ -27,10 +25,4 @@ class MainActivity : ComponentActivity() {
             }
         }
     }
-}
-
-// SEMENTARA: hapus bagian ini kalau DataSiswaApp sudah dibuat di file sendiri
-@Composable
-fun DataSiswaApp(modifier: Modifier = Modifier) {
-    Text(text = "Data Siswa", modifier = modifier)
 }
